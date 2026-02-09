@@ -1,1 +1,1 @@
-[[file:image.jpg]]
+[[file:testdata/result.jpg]]
