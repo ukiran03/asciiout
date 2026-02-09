@@ -1,1 +1,7 @@
 [[file:testdata/result.jpg]]
+
+Inspiration: [[https://robertheaton.com/2018/06/12/programming-projects-for-advanced-beginners-ascii-art/][Programming Projects for Advanced Beginners #1: ASCII art]]
+
+Todos:
+ - Add Color support
+ - Add CLI arg features
